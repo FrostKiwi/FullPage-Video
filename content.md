@@ -10,7 +10,7 @@
     <td>アルミ ・ ステンレス ・ 伸銅品等の金属プレス成型加工</td>
   </tr>
   <tr>
-    <th>設立</th>
+    <th>創業</th>
     <td>1973年（昭和48年）</td>
   </tr>
   <tr>
@@ -35,11 +35,7 @@
   </tr>
   <tr>
     <th></th>
-    <td style="display: flex; align-items: center;"><span id="telLabel" style="width: 75px">Tel</span><object aria-labelledby="telLabel" style="height: 2em" data="/assets/tel.svg" type="image/svg+xml"></object></td>
-  </tr>
-  <tr>
-    <th></th>
-    <td style="display: flex; align-items: center;"><span id="faxLabel" style="width: 75px">Fax</span><object aria-labelledby="faxLabel" style="height: 2em" data="/assets/fax.svg" type="image/svg+xml"></object></td>
+    <td>ドライバー様へ<br>25号線からでも183号線の橋からでも、<br>どちらでも10t車で通行可能です。</td>
   </tr>
   <tr>
     <th></th>
@@ -87,14 +83,6 @@
     <td></td>
   </tr>
   <tr>
-    <th>ピンゲージセット</th>
-    <td>1.550 ～ 6.275</td>
-  </tr>
-  <tr>
-    <th></th>
-    <td>9.800 ～ 12.525</td>
-  </tr>
-  <tr>
     <th>運搬車</th>
     <td>3t トラック</td>
   </tr>
@@ -103,3 +91,11 @@
     <td>2t フォークリフト</td>
   </tr>
 </table>
+
+<div class="insta">
+  <a href="https://www.instagram.com/okuno.osaka"><img src="/assets/insta-qr.svg" alt="奥野製作所 Instagram QRコード" width="112" height="112"></a>
+  <div>
+    <strong>Instagram</strong><br>
+    <a href="https://www.instagram.com/okuno.osaka">@okuno.osaka</a>
+  </div>
+</div>

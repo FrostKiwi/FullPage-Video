@@ -35,6 +35,34 @@ th {
 	width: 0%;
 }
 
+.insta {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 1.5em;
+	margin-top: 2em;
+	padding: 1em;
+	border: 1px solid #ffffff26;
+	border-radius: 12px;
+	background-color: #ffffff0a;
+}
+
+.insta a:has(img) {
+	border-bottom: none;
+}
+
+.insta img {
+	display: block;
+	flex-shrink: 0;
+	margin: 0;
+	border-radius: 8px;
+}
+
+.insta div {
+	min-width: 0;
+	overflow-wrap: anywhere;
+}
+
 .content {
 	margin: auto;
 	max-width: 38em;
