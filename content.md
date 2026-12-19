@@ -18,7 +18,7 @@
     <td>二代目社長　奥野和夫</td>
   </tr>
   <tr>
-    <th></th>
+    <td></td>
     <td>　工場長　　奥野晃子</td>
   </tr>
   <tr>
@@ -26,7 +26,7 @@
     <td>〒582-0022</td>
   </tr>
   <tr>
-    <th></th>
+    <td></td>
     <td>大阪府柏原市国分市場1丁目3176-1</td>
   </tr>
   <tr>
@@ -34,11 +34,11 @@
     <td><iframe title="Google Maps frame" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d210252.24517793747!2d135.65380368558542!3d34.574025!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6001289cc0000001%3A0x3636541c70e53652!2z5aWl6YeO6KO95L2c5omA!5e0!3m2!1sja!2sjp!4v1716047533412!5m2!1sja!2sjp" width="100%" height="330" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></td>
   </tr>
   <tr>
-    <th></th>
+    <td></td>
     <td>ドライバー様へ<br>25号線からでも183号線の橋からでも、<br>どちらでも10t車で通行可能です。</td>
   </tr>
   <tr>
-    <th></th>
+    <td></td>
     <td style="display: flex; align-items: center;"><span id="emailLabel" style="width: 75px">E-Mail</span><object aria-labelledby="emailLabel" style="height: 2em" data="/assets/em.svg" type="image/svg+xml"></object></td>
   </tr>
 </table>
@@ -87,7 +87,7 @@
     <td>3t トラック</td>
   </tr>
   <tr>
-    <th></th>
+    <td></td>
     <td>2t フォークリフト</td>
   </tr>
 </table>
